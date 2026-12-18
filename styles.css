@@ -4,6 +4,7 @@
 ======================================================== */
 
 :root {
+  color-scheme: light only;
   --gold-primary: #cba135;
   --gold-light: #f7e7a9;
   --gold-dark: #8c671a;
@@ -802,7 +803,10 @@ html, body {
   font-family: var(--font-script);
   font-size: 54px;
   color: #3b2808;
-  line-height: 1;
+  line-height: 1.35;
+  padding: 4px 18px;
+  display: inline-block;
+  overflow: visible;
   background: var(--gold-text-gradient);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -994,7 +998,10 @@ html, body {
 .person-name {
   font-family: var(--font-script);
   font-size: 56px;
-  line-height: 1;
+  line-height: 1.35;
+  padding: 4px 18px;
+  display: inline-block;
+  overflow: visible;
   background: var(--gold-text-gradient);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
