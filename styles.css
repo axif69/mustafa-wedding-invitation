@@ -851,12 +851,14 @@ html, body {
 }
 
 .to-guest-line {
-  font-family: var(--font-script);
-  font-size: 32px;
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
   color: #302008;
-  line-height: 1.1;
+  line-height: 1.35;
   border-bottom: 1.5px solid #cba135;
-  padding-bottom: 2px;
+  padding-bottom: 4px;
 }
 
 .decorative-rule {
@@ -1641,7 +1643,7 @@ html, body {
   }
 
   .to-guest-line {
-    font-size: 26px;
+    font-size: 18px;
   }
 
   .cover-footer {
