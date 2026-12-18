@@ -461,7 +461,7 @@ document.addEventListener('DOMContentLoaded', () => {
   sendDirectWhatsAppBtn.addEventListener('click', () => {
     const name = customGuestInput.value.trim() || 'Respected Guest & Family';
     const url = getPersonalizedUrl();
-    const msg = `*Wedding Invitation of Mustafa & Zainab* 💍\n\nDear *${name}*,\n\nWe cordially invite you and your family to celebrate the wedding ceremony of our beloved son *Mustafa* with *Zainab* on *Tuesday, 19th January 2027* at *Hussaini Masjid Sahen, Bhopal*.\n\nPlease tap the royal link below to open your invitation:\n👉 ${url}\n\nWarm regards,\n*Shabbir Husain Alotwala & Family*`;
+    const msg = `*Wedding Invitation of Mustafa & Zainab* 💍\n\nDear *${name}*,\n\nWe cordially invite you and your family to celebrate the wedding ceremony of our beloved son *Mustafa* with *Zainab* on *Tuesday, 19th January 2027* at *Haidery Masjid, Bhopal*.\n\nPlease tap the royal link below to open your invitation:\n👉 ${url}\n\nWarm regards,\n*Shabbir Husain Alotwala & Family*`;
     
     window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank');
     setGuestName(name);
@@ -471,7 +471,7 @@ document.addEventListener('DOMContentLoaded', () => {
   shareInvitationBtn.addEventListener('click', () => {
     const guest = displayGuestName.textContent;
     const url = window.location.href;
-    const msg = `*Wedding Invitation: Mustafa & Zainab* 💍\n\nCordially inviting you on *Tuesday, 19th January 2027* at *Hussaini Masjid Sahen, Bhopal*.\n\nTap to open the interactive invitation:\n👉 ${url}`;
+    const msg = `*Wedding Invitation: Mustafa & Zainab* 💍\n\nCordially inviting you on *Tuesday, 19th January 2027* at *Haidery Masjid, Bhopal*.\n\nTap to open the interactive invitation:\n👉 ${url}`;
 
     if (navigator.share) {
       navigator.share({
@@ -507,7 +507,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function setupCalendarLink() {
     const title = encodeURIComponent('Wedding: Mustafa & Zainab');
     const details = encodeURIComponent('Cordially invited to the wedding celebration of Mustafa (S/o Shabbir Husain Alotwala) & Zainab (D/o Quresh Bhai Salumberwala). Gents: 8:00 PM.');
-    const location = encodeURIComponent('Hussaini Masjid Sahen, Malipura, Peergate, Bhopal, Madhya Pradesh, India');
+    const location = encodeURIComponent('Haidery Masjid, Haidery Area, Beldarpura, Peer Gate, Bhopal, Madhya Pradesh 462001, India');
     // 19 January 2027 from 20:00 to 23:00 IST (UTC: 14:30 to 17:30)
     const dates = '20270119T143000Z/20270119T173000Z';
     const gCalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}`;
